@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Navigation2</title>
+
+<style>
+
+header, footer {
+    background: #001F3F;
+    color: #FFD700;
+    text-align: center;
+    padding: 15px;
+}
+
+header img {
+    width: 180px;
+    height: 200px;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #E2E8F0;
+}
+
+li {
+    float: left;
+}
+
+li a, .dropbtn {
+    display: inline-block;
+    color: #0A192F;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+li a:hover, .dropdown:hover .dropbtn {
+    background-color: #FFD700;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #E2E8F0;
+    min-width: 90px;
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: #0A192F;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: lightblue;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+nav.sidebar {
+    width: 150px;
+    background: #E2E8F0;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+}
+
+nav.sidebar ul {
+    list-style: none;
+    padding: 0;
+    background: none;
+}
+
+nav.sidebar li {
+    float: none;
+    margin-bottom: 12px;
+}
+
+nav.sidebar a {
+    text-decoration: none;
+    color: #0A192F;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#content {
+    flex: 1;
+    padding: 20px;
+    background: #E2E8F0;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="Ako.jpg" style="width:180px; height:200px">
+
+    <h4>Margel Tagubase</h4>
+    <h1>SDIHS</h1>
+    <h3>Santo Domingo Integrated High School</h3>
+    <p>Brgy. Santo Domingo, Santa Rosa City, Laguna</p>
+</header>
+
+<ul>
+
+
+
+<li>
+                <a onclick="loadContent('Home')">Home</a>
+            </li>
+    
+
+
+<li class="dropdown">
+        <a href="javascript:void(0)" class="dropbtn">Term 1</a>
+
+        <div class="dropdown-content">
+            <a href="url">Visual Arts</a>
+        </div>
+    </li>
+
+    <li class="dropdown">
+        <a href="javascript:void(0)" class="dropbtn">Term 2</a>
+
+        <div class="dropdown-content">
+
+            <a href="http://127.0.0.1:19069/main/0/storage/emulated/0/Act%201.Margel.html">Activity 1</a>
+
+            <a href="http://127.0.0.1:19069/main/0/storage/emulated/0/Act%202.SDIHS.html">Activity 2</a>
+
+            <a href="http://127.0.0.1:19069/main/0/storage/emulated/0/Act%203.Tagubase.html">Activity 3</a>
+
+            <a href="http://127.0.0.1:19069/main/0/storage/emulated/0/Act%204.margel%20tagubase%232.html">Activity 4</a>
+
+            <a href="http://127.0.0.1:19069/main/0/storage/emulated/0/Act%205.Ako.html">Activity 5</a>
+
+            <a href="http://127.0.0.1:19069/main/0/storage/emulated/0/Act%206.Link.html">Activity 6</a>
+
+            <a href="http://127.0.0.1:19069/main/0/storage/emulated/0/Act%207%20List.html">Activity 7</a>
+
+            <a href="http://127.0.0.1:19069/main/0/storage/emulated/0/Act%208%20Schedule.html">Activity 8</a>
+
+            <a href="http://127.0.0.1:19069/main/0/storage/emulated/0/Alignment.html">Activity 9</a>
+
+            <a href="http://127.0.0.1:19069/main/0/storage/emulated/0/Animation3.html">Activity 10</a>
+
+        </div>
+    </li>
+
+<li>                <a onclick="loadContent('Term 3')">Term 3</a>
+            </li>
+
+    
+<li>
+                <a href="https://www.facebook.com/share/19jfxQjMYf/">About</a>
+            </li>
+    
+
+</ul>
+
+
+<div class="container">
+
+    <nav class="sidebar">
+
+        <ul>
+            <li>
+                <a onclick="loadContent('Mission')">Mission</a>
+            </li>
+
+            <li>
+                <a onclick="loadContent('Vision')">Vision</a>
+            </li>
+
+            <li>
+                <a onclick="loadContent('Core')">Core Values</a>
+            </li>
+
+            <li>
+                <a onclick="loadContent('Philosophy')">Philosophy</a>
+            </li>
+        </ul>
+
+    </nav>
+
+<div id="content">
+
+        <h1>Welcome!</h1>
+       
+
+    </div>
+
+    
+</div>
+
+
+<footer>
+    <p>&copy; Margel Tagubase - 10 kanlaon</p>
+</footer>
+
+
+<script>
+
+function loadContent(section) {
+
+    const content = document.getElementById('content');
+
+    if (section === 'Mission') {
+
+        content.innerHTML = `
+        <h2>Mission</h2>
+        <p>
+        To protect and promote the right of every Filipino to a quality,
+        equitable, culture-based, and complete basic education where
+        learning happens.
+        </p>
+        `;
+
+    }
+
+    else if (section === 'Vision') {
+
+        content.innerHTML = `
+        <h2>Vision</h2>
+        <p>
+        We dream of Filipinos who passionately love their country and whose
+        competencies and values enable them to realize their full potential
+        and contribute meaningfully to building the nation. We are a
+        learner-centered public institution, the Department of Education
+        continuously improves itself to better serve its stakeholders.
+        </p>
+        `;
+
+    }
+
+    else if (section === 'Core') {
+
+        content.innerHTML = `
+        <h2>Core Values</h2>
+        <p>
+        MAKA-Diyos<br>
+        MAKA-Kalikasan<br>
+        MAKA-Bansa<br>
+        MAKA-Tao
+        </p>
+        `;
+
+    }
+
+    else if (section === 'Philosophy') {
+
+        content.innerHTML = `
+        <h2>Philosophy</h2>
+        <p>
+        The philosophies shape the principles that guide teaching and
+        learning in the Philippines' education system.
+        </p>
+        `;
+
+    }
+else if (section === 'Home') {
+
+        content.innerHTML = `
+        <h1>Welcome to SDIHS!</h1>
+        <p>Batang SANTO likas na Mabait,Matalino,Aktibo!</p><br>
+<p>School for talented students.</p><br>
+<p>10-Kanlaon</p>
+        `;
+
+    }
+
+
+else if (section === 'Term 3') {
+
+        content.innerHTML = `
+<marquee scrollamount="3"direction="right">
+        <h1>Goodbye</h1>
+        </marquee>
+        `;
+
+    }
+
+
+
+
+}
+
+</script>
+
+</body>
+</html>
